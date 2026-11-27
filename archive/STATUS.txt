@@ -1,0 +1,1 @@
+Milestone 1 (single-cycle core) not yet simulated. Run sim\run_sim.bat and paste output.

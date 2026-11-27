@@ -1,0 +1,17 @@
+# Vivado generated project and logs (rebuild with the tcl scripts)
+.Xil/
+NA/
+vivado/*/
+*.jou
+*.log
+*.str
+*.backup.*
+# Build outputs and laptop-viewer dumps
+build/
+sim/work/
+*.vcd
+*.out
+# Big binaries go in GitHub Releases, not git history
+*.bit
+*.wad
+sw/build/

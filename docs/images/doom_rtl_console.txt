@@ -1,0 +1,72 @@
+WARNING: C:/Users/legen/Desktop/RV32/sim/tb_ddr.v:162: $readmemh(../../sw/build/doom.hex): Not enough words in the file for the requested range [0:16777215].
+WARNING: C:/Users/legen/Desktop/RV32/sim/tb_ddr.v:166: $readmemh(freedoom1.hex): Not enough words in the file for the requested range [8388608:16777215].
+WARNING: C:/Users/legen/Desktop/RV32/sim/tb_ddr.v:167: $readmemh(doom_boot_warp.hex): Not enough words in the file for the requested range [8387584:16777215].
+
+RV32IM Doom (doomgeneric) on a home-made RISC-V core
+WAD: 28795076 bytes at 0x82000000, header 'IWAD'
+command line: doom -iwad freedoom1.wad -warp 1 1
+DG_Init: framebuffer at 0x10000000, 320x200x8
+                           Doom Generic 0.1
+Z_Init: Init zone memory allocation daemon. 
+zone memory: 0x800f1e50, 600000 allocated for zone
+Using . for configuration and saves
+V_Init: allocate screens.
+M_LoadDefaults: Load system defaults.
+saving config in .default.cfg
+W_Init: Init WADfiles.
+ adding freedoom1.wad
+Using ./.savegame/ for savegames
+===========================================================================
+                           Freedoom: Phase 1
+===========================================================================
+ Doom Generic is free software, covered by the GNU General Public
+ License.  There is NO warranty; not even for MERCHANTABILITY or FITNESS
+ FOR A PARTICULAR PURPOSE. You are welcome to change and distribute
+ copies under certain conditions. See the source for more information.
+===========================================================================
+ WARNING: You are playing using one of the Freedoom IWAD
+ files, which might not work in this port. See this page
+ for more information on how to play using Freedoom:
+   http://www.chocolate-doom.org/wiki/index.php/Freedoom
+===========================================================================
+I_Init: Setting up machine state.
+M_Init: Init miscellaneous info.
+[tb] progress: 10 M cycles, pc=80031484, frames=0, time 200000210000
+[tb] progress: 20 M cycles, pc=8003148c, frames=0, time 400000210000
+[tb] progress: 30 M cycles, pc=80031498, frames=0, time 600000210000
+[tb] progress: 40 M cycles, pc=800314a4, frames=0, time 800000210000
+[tb] progress: 50 M cycles, pc=80031498, frames=0, time 1000000210000
+[tb] progress: 60 M cycles, pc=80031480, frames=0, time 1200000210000
+[tb] progress: 70 M cycles, pc=800314ac, frames=0, time 1400000210000
+[tb] progress: 80 M cycles, pc=800314a8, frames=0, time 1600000210000
+[tb] progress: 90 M cycles, pc=80020ca0, frames=0, time 1800000210000
+[tb] progress: 100 M cycles, pc=80031480, frames=0, time 2000000210000
+[tb] progress: 110 M cycles, pc=8004fc30, frames=0, time 2200000210000
+R_Init: Init DOOM refresh daemon - .......................................
+P_Init: Init Playloop state.
+S_Init: Setting up sound.
+D_CheckNetGame: Checking network game status.
+startskill 2  deathmatch: 0  startmap: 1  startepisode: 1
+player 1 of 1 (1 nodes)
+Emulating the behavior of the 'Ultimate Doom' executable.
+HU_Init: Setting up heads up display.
+ST_Init: Init status bar.
+[tb] progress: 120 M cycles, pc=800303c4, frames=0, time 2400000210000
+[tb] progress: 130 M cycles, pc=80031484, frames=0, time 2600000210000
+I_InitGraphics: framebuffer: x_res: 320, y_res: 200, x_virtual: 320, y_virtual: 200, bpp: 8
+I_InitGraphics: framebuffer: RGBA: 0000, red_off: 0, green_off: 0, blue_off: 0, transp_off: 0
+I_InitGraphics: DOOM screen size: w x h: 320 x 200
+I_InitGraphics: Auto-scaling factor: 1
+[tb] progress: 140 M cycles, pc=80031490, frames=0, time 2800000210000
+[tb] frame 1 presented at cycle 147754813
+[tb] key 173 down
+[tb] frame 2 presented at cycle 148149996
+[tb] key 173 down
+[tb] frame 3 presented at cycle 148985531
+[tb] progress: 150 M cycles, pc=80030db4, frames=3, time 3000000210000
+[tb] frame 4 presented at cycle 150462184
+[tb] frame 5 presented at cycle 151905781
+[tb] key 173   up
+[tb] frame 6 presented at cycle 153379872
+EXIT 0 cycles=153379872 frames=6 (frame limit)
+C:/Users/legen/Desktop/RV32/sim/tb_ddr.v:291: $finish called at 3067597650000 (1ps)

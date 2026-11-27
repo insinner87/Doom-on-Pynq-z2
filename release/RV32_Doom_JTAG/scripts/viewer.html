@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Doom on RV32 (via JTAG)</title>
+<style>
+ body{background:#111;color:#ccc;font:14px sans-serif;text-align:center;margin:20px}
+ img{width:960px;height:600px;image-rendering:pixelated;border:2px solid #444;background:#000}
+</style></head><body>
+<h2>Doom running on my RV32 core (PYNQ-Z2), frames read over JTAG</h2>
+<img id="f" alt="waiting for build/frame.bmp ...">
+<p id="s">waiting for first frame</p>
+<script>
+// Reloads frame.bmp as fast as it arrives. The query string defeats the browser cache.
+const img = document.getElementById('f'), s = document.getElementById('s');
+let n = 0, t0 = performance.now();
+function next(){ img.src = 'frame.bmp?' + Date.now(); }
+img.onload = () => { n++; s.textContent = (n / ((performance.now()-t0)/1000)).toFixed(1) + ' fps in browser'; setTimeout(next, 30); };
+img.onerror = () => setTimeout(next, 300);
+next();
+</script></body></html>
